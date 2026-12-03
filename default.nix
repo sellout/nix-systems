@@ -1,12 +1,10 @@
 ## TODO: Make this more dynamic. See nix-systems/nix-systems#12.
 ##
-## In the meantime, this should at least combine the systems available via
-## github:garnix-io/nix-systems and flake-utils.lib.defaultSystems (which
-## currently coincides with github:nix-systems/default).
+## This is the set of systems I have available to build on (minus x86_64-darwin,
+## since Nixpkgs agressively doesn’t support that as of 26.11).
 [
   "aarch64-darwin"
   "aarch64-linux"
-  "i686-linux" # our only 32-bit system, testable by garnix
-  "x86_64-darwin" # this system is _not_ currently testable by garnix
+  "i686-linux"
   "x86_64-linux"
 ]
